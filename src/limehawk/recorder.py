@@ -9,9 +9,10 @@ class Recorder:
         self.path = Path(path).resolve()
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.buffer = []
+        self.run_id = uuid.uuid4().hex # Lazy run
 
     def __enter__(self):
-        self.run_id = uuid.uuid4().hex
+        self.run_id = uuid.uuid4().hex # Creates new ID when used in with statement
         return self
 
     def __exit__(self, exc_type, exc_val, exc_tb):

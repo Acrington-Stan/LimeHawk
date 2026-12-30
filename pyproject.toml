@@ -4,8 +4,14 @@ limehawk = "limehawk.cli:main"
 [project]
 name = "limehawk"
 description = "Flight recorder for image analysis"
-version = "0.1.0"
+version = "0.1.1"
 requires-python = ">=3.13"
 dependencies = [
-
+    "json",
+    "uuid",
+    "hashlib",
+    "time",
+    "functools",
+    "numpy",
+    "atexit"
 ]
