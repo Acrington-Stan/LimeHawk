@@ -1,0 +1,11 @@
+[project.scripts]
+limehawk = "limehawk.cli:main"
+
+[project]
+name = "limehawk"
+description = "Flight recorder for image analysis"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+
+]
